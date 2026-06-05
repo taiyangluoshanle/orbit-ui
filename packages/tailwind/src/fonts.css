@@ -1,0 +1,88 @@
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Extrabold'),
+    local('Bluetti-Extrabold'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Extrabold.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Extrabold.ttf?v=1698734472') format('truetype');
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Bold'),
+    local('Bluetti-Bold'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Bold.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Bold.ttf?v=1698734472') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Semibold'),
+    local('Bluetti-Semibold'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Semibold.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Semibold.ttf?v=1698734472') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Medium'),
+    local('Bluetti-Medium'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Medium.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Medium.ttf?v=1698734472') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Normal'),
+    local('Bluetti'),
+    local('Bluetti-Regular'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Normal.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Normal.ttf?v=1698734472') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Light'),
+    local('Bluetti-Light'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Light.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Light.ttf?v=1698734472') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Extralight'),
+    local('Bluetti-Extralight'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Extralight.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Extralight.ttf?v=1698734472') format('truetype');
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bluetti';
+  src:
+    local('Bluetti Thin'),
+    local('Bluetti-Thin'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Thin.otf?v=1706673705') format('opentype'),
+    url('https://cdn.shopify.com/s/files/1/0536/3390/8911/files/BLUETTI_2.0_Thin.ttf?v=1698734472') format('truetype');
+  font-weight: 100;
+  font-display: swap;
+}

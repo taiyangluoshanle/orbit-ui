@@ -1,0 +1,11 @@
+@custom-variant dark (&:is(.dark *));
+
+@variant sm-only (@media (min-width: 32em) and (max-width: 48em));
+@variant md-only (@media (min-width: 48em) and (max-width: 64em));
+@variant lg-only (@media (min-width: 64em) and (max-width: 80em));
+@variant xl-only (@media (min-width: 80em) and (max-width: 96em));
+@variant 2xl-only (@media (min-width: 96em));
+
+@variant sm-max (@media (max-width: 48em));
+@variant btsize-max (@media (max-width: 46.875em));
+@variant lg-max (@media (max-width: 64em));

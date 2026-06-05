@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "@orbit/tailwind";
+@import "@fontsource-variable/geist";
+
+@source "../node_modules/@orbit/ui/src";
+
+@theme {
+  --font-sans: 'Geist Variable', sans-serif;
+}

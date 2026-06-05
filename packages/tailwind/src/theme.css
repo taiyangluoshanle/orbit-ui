@@ -1,0 +1,168 @@
+@theme inline {
+  /* ── Typography ── */
+  --font-sans: "Bluetti", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Bluetti", Palatino, ui-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+  --font-display: "Sora", "Noto Sans SC", sans-serif;
+
+  /* ── Font Size ── */
+  --text-2xs: 0.625rem;
+  --text-2xs--line-height: 1.5;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.375rem;
+  --text-2xl--line-height: 1.625rem;
+  --text-3xl: 1.5rem;
+  --text-3xl--line-height: 1.875rem;
+  --text-4xl: 1.75rem;
+  --text-4xl--line-height: 2.125rem;
+  --text-5xl: 2rem;
+  --text-5xl--line-height: 2.5rem;
+  --text-6xl: 2.5rem;
+  --text-6xl--line-height: 3rem;
+  --text-7xl: 3rem;
+  --text-7xl--line-height: 3.5rem;
+  --text-8xl: 3.75rem;
+  --text-8xl--line-height: 4.25rem;
+  --text-9xl: 4.5rem;
+  --text-9xl--line-height: 5rem;
+
+  /* ── Breakpoints ── */
+  --breakpoint-sm: 32em;
+  --breakpoint-sm-plus: 40em;
+  --breakpoint-btsize: 46.875em;
+  --breakpoint-mb: 48em;
+  --breakpoint-md: 52em;
+  --breakpoint-lg: 64em;
+  --breakpoint-xl: 80em;
+  --breakpoint-1\.5xl: 90em;
+  --breakpoint-2xl: 96em;
+  --breakpoint-3xl: 120em;
+  --breakpoint-4xl: 160em;
+
+  --breakpoint-2xl-a: 50em;
+  --breakpoint-2xl-b: 56.25em;
+  --breakpoint-2xl-c: 62.5em;
+  --breakpoint-2xl-d: 68.75em;
+  --breakpoint-2xl-e: 75em;
+  --breakpoint-2xl-f: 81.25em;
+  --breakpoint-3xl-a: 87.5em;
+  --breakpoint-3xl-b: 93.75em;
+  --breakpoint-3xl-c: 100em;
+  --breakpoint-3xl-d: 106.25em;
+  --breakpoint-3xl-e: 112.5em;
+  --breakpoint-3xl-f: 118.75em;
+  --breakpoint-4xl-a: 125em;
+  --breakpoint-4xl-b: 131.25em;
+  --breakpoint-4xl-c: 137.5em;
+  --breakpoint-4xl-d: 143.75em;
+  --breakpoint-4xl-e: 150em;
+  --breakpoint-4xl-f: 156.25em;
+
+  /* ── Z-Index ── */
+  --z-index-menu: 100;
+  --z-index-sticky: 200;
+  --z-index-header: 300;
+  --z-index-overlay: 400;
+  --z-index-modal: 500;
+  --z-index-toast: 600;
+  --z-index-tooltip: 700;
+
+  /* ── Aspect Ratio ── */
+  --aspect-1\/2: 1/2;
+  --aspect-2\/1: 2/1;
+  --aspect-2\/3: 2/3;
+  --aspect-3\/2: 3/2;
+  --aspect-3\/4: 3/4;
+  --aspect-4\/3: 4/3;
+  --aspect-9\/16: 9/16;
+  --aspect-16\/9: 16/9;
+
+  /* ── Spacing ── */
+  --spacing: 0.25rem;
+  --spacing-nav: var(--height-nav);
+  --spacing-screen: var(--screen-height, 100vh);
+
+  /* ── Height ── */
+  --height-screen: var(--screen-height, 100vh);
+  --height-screen-no-nav: calc(var(--screen-height, 100vh) - var(--height-nav));
+  --height-screen-dynamic: var(--screen-height-dynamic, 100vh);
+
+  /* ── Max Width ── */
+  --max-width-content: 90rem;
+
+  /* ── Radius ── */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* ── Brand Colors ── */
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-active: var(--brand-active);
+  --color-brand-subtle: var(--brand-subtle);
+
+  /* ── Background ── */
+  --color-background: var(--bg-primary);
+  --color-background-secondary: var(--bg-secondary);
+  --color-background-tertiary: var(--bg-tertiary);
+  --color-background-inverse: var(--bg-inverse);
+
+  /* ── Foreground ── */
+  --color-foreground: var(--fg-primary);
+  --color-foreground-secondary: var(--fg-secondary);
+  --color-foreground-muted: var(--fg-muted);
+  --color-foreground-inverse: var(--fg-inverse);
+
+  /* ── Semantic ── */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-info: var(--info);
+
+  /* ── Surface & Border ── */
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  /* ── Shadcn Compatibility ── */
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}

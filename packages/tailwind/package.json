@@ -1,0 +1,34 @@
+{
+  "name": "@orbit/tailwind",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "description": "Orbit Design System - Shared TailwindCSS theme, tokens and base styles",
+  "exports": {
+    ".": "./src/index.css",
+    "./tokens": "./src/tokens.css",
+    "./fonts": "./src/fonts.css",
+    "./theme": "./src/theme.css",
+    "./animations": "./src/animations.css",
+    "./variants": "./src/variants.css",
+    "./base": "./src/base.css",
+    "./utilities": "./src/utilities.css"
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "peerDependencies": {
+    "tailwindcss": "^4.0.0"
+  },
+  "keywords": [
+    "tailwindcss",
+    "design-system",
+    "theme",
+    "tokens",
+    "orbit"
+  ],
+  "license": "MIT"
+}

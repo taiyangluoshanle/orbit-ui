@@ -1,87 +1,71 @@
-# Welcome to React Router!
+# @orbit/ui
 
-A modern, production-ready template for building full-stack React applications using React Router.
+基于 React + TailwindCSS + Shadcn UI 构建的组件库。
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
-
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
-
-## Getting Started
-
-### Installation
-
-Install the dependencies:
+## 安装
 
 ```bash
-npm install
+npm install @orbit/ui
 ```
 
-### Development
+## 使用
 
-Start the development server with HMR:
+```tsx
+// 引入样式（必须）
+import "@orbit/ui/styles.css";
+
+// 导入组件
+import { Button, Input, Card, Badge } from "@orbit/ui";
+
+function App() {
+  return (
+    <div>
+      <Button variant="default">Click me</Button>
+      <Input placeholder="输入内容..." />
+      <Badge variant="secondary">New</Badge>
+    </div>
+  );
+}
+```
+
+## 组件列表
+
+| 组件 | 描述 |
+|------|------|
+| `Button` | 按钮组件，支持 default/secondary/outline/ghost/destructive/link 变体 |
+| `Input` | 文本输入框 |
+| `Textarea` | 多行文本输入框 |
+| `Label` | 表单标签 |
+| `Badge` | 标签/徽章 |
+| `Card` | 卡片容器 (CardHeader, CardTitle, CardDescription, CardContent, CardFooter) |
+| `Dialog` | 对话框 (DialogTrigger, DialogContent, DialogHeader, DialogTitle...) |
+| `Select` | 选择器 (SelectTrigger, SelectContent, SelectItem...) |
+
+## Peer Dependencies
+
+- `react` >= 18.0.0
+- `react-dom` >= 18.0.0
+
+## 开发
 
 ```bash
+# 启动文档开发服务器
 npm run dev
-```
 
-Your application will be available at `http://localhost:5173`.
+# 构建组件库
+npm run build:lib
 
-## Building for Production
-
-Create a production build:
-
-```bash
+# 构建文档站点
 npm run build
 ```
 
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
+## 发布
 
 ```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
+npm run build:lib
+npm publish --access public
 ```
 
-The containerized application can be deployed to any platform that supports Docker, including:
+## License
 
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+MIT
